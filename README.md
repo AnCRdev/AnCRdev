@@ -1,7 +1,7 @@
 # Carlos Andree Colquehuanca Rojas
 
 **Full-Stack Software Engineer · SaaS Architecture & AI Systems**  
-📍 Puno / Lima, Perú
+Puno / Lima, Perú
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/carlos-andree-colquehuanca-rojas-5039a3303)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:colquehuancarojascarlosandree@gmail.com)
@@ -14,15 +14,15 @@
 
 Ingeniero de software full-stack enfocado en diseñar sistemas web escalables, seguros y mantenibles bajo **Arquitectura Hexagonal (Clean / Ports & Adapters)**. Me especializo en construir plataformas **SaaS B2B multi-tenant** de punta a punta — desde modelado relacional y seguridad Zero-Trust hasta interfaces interactivas en React/Three.js, automatización con IA e integración IoT.
 
-- 🚀 **En producción:** **AgendaOdonto** (`agendaodonto.pro`) — plataforma SaaS dental multi-tenant con odontograma 3D y plano de control administrativo aislado.
-- 🧱 **Arquitectura & Calidad:** TypeScript estricto, pruebas automatizadas con Vitest y Playwright, contenedores Docker multi-stage y despliegue cloud.
-- 🤖 **IA & Automatización:** Agentes de investigación científica, clustering jerárquico (NLP), LLM scoring con Gemini y flujos n8n.
+-  **En producción:** **AgendaOdonto** (`agendaodonto.pro`) — plataforma SaaS dental multi-tenant con odontograma 3D y plano de control administrativo aislado.
+-  **Arquitectura & Calidad:** TypeScript estricto, pruebas automatizadas con Vitest y Playwright, contenedores Docker multi-stage y despliegue cloud.
+-  **IA & Automatización:** Agentes de investigación científica, clustering jerárquico (NLP), LLM scoring con Gemini y flujos n8n.
 
 ---
 
 ### Proyecto Estrella en Producción
 
-#### 🦷 AgendaOdonto SaaS (`agendaodonto.pro`) *(Repositorio privado — producto en producción)*
+####  AgendaOdonto SaaS (`agendaodonto.pro`) *(Repositorio privado — producto en producción)*
 Plataforma integral de gestión clínica odontológica **multi-tenant** construida con enfoque de arquitectura empresarial:
 - **Backend Hexagonal (`NestJS 10` + `TypeScript` + `PostgreSQL 16` + `Prisma 6`):** aislamiento estricto por clínica (`TenancyGuard`), control de ciclo de vida y cupos en `< 1 ms`, SSE en tiempo real, OAuth con Google y auditoría inmutable.
 - **Control Plane Aislado (`admin.agendaodonto.pro`):** MFA **TOTP RFC 6238** + cifrado **AES-256-GCM** con `node:crypto`, cookies host-only `__Host-*`, Step-Up TOTP, soporte *Break-Glass* efímero solo lectura, motor de *Health Score*, libro mayor SaaS en centavos y webhooks HMAC firmados (**Stripe**, **Culqi**, **MercadoPago**).
